@@ -1,0 +1,19 @@
+/** @format */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+@import 'flowbite/src/themes/themes';
+
+@plugin "tailwind-scrollbar";
+@plugin "flowbite/plugin";
+
+@layer ui-sdk;
+
+/* Relative to this file. In Laravel (resources/css/app.css) use "../../node_modules/flowbite". */
+@source "../node_modules/flowbite";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+}
